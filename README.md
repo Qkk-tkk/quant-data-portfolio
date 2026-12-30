@@ -33,3 +33,8 @@
 [GitHub 源码或材料](https://github.com/Qkk-tkk/chengdu-low-altitude-study) · [在线作品](https://vwap-execution-study-fmq.ingeniousmeringue16.chatgpt.site/chengdu-matlab.html)
 
 仓库内容分别包含研究代码、复现说明或公开展示材料。研究假设和评测范围见各项目说明。
+
+
+## 长三角低空经济与数字化空域治理论文
+
+[原文与研究完善方案](low-altitude-papers/README.md) · 区域面板、空间溢出、审批成本与安全暴露量分析，附样本口径及证据审查。
